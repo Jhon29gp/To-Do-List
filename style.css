@@ -1,0 +1,13 @@
+#listaTareas li {
+  margin: 10px 0px;
+  background: #eee;
+  padding: 10px;
+}
+
+#listaTareas li button {
+  margin-left: 10px;
+}
+
+li {
+  cursor: pointer;
+}
